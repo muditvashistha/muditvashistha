@@ -1,16 +1,14 @@
 <h1 align="center">Hi 👋, I'm Mudit</h1>
-<h3 align="center">Enthusiastic and driven Individual interested in learning about new technologies and solving problems using a developed skillset regarding Data Science, Machine Learning, Deep Learning along with Web Development.</h3>
+<h3 align="center"Artificial Intelligence & Data Science graduate with production experience in LLM-powered systems, backend engineering,
+and on-premise AI deployment, seeking to build intelligent systems at scale. Currently working as a Machine Learning Engineer</h3>
 
-- 🌱 I’m currently learning **Javascript, MongoDB , Flask**
+- 🌱 I’m currently learning **FastAPI, Redis, Docker, PostgreSQL, Backend Development**
 
-- 👯 I’m looking to collaborate on **Web Development,Machine and Deep Learning operations**
+- 👯 I’m looking to collaborate on **Web Development,Machine Learning and Deep Learning operations**
 
-- 🤝 I’m looking for help with **Backend Development**
-
-- 💬 Ask me about **Python, Machine Learning, Deep Learning, Front End Development, Database and its management**
+- 💬 Ask me about **Python, Machine Learning, Deep Learning, Front End Development, Database Management, NLP, Web Scraping**
 
 - 📫 How to reach me **mudit26v@gmail.com**
-<img src="got.gif">
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/mudit vashistha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mudit vashistha" height="30" width="40" /></a>
